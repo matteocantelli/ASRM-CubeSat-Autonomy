@@ -34,18 +34,22 @@
 
 ## Visual Portfolio
 
-**Ground Control Dashboard (MATLAB App Designer)**
+**Ground Control Dashboard (MATLAB App Designer):**
+
 **The interactive interface displays real-time telemetry, financial yields, and subsystem health throughout the simulation.**
+
 **Dashboard View**: [Watch on YouTube](https://youtu.be/q8LVh3k_NUE)
 
-**Orbital Visualization (Google Earth)**
+**Orbital Visualization (Google Earth):**
+
 **Orbital data export for the validation of VIP target coverage and Ground Station visibility windows.**
+
 **Orbital Simulation**: [Watch on YouTube](https://youtu.be/VeOYQ8ZM4l4)
 
 ## Official Documentation
 
 **The complete technical paper, detailing the neural network architecture and reward shaping strategy, is archived on Zenodo:**
-**DOI**: [10.5281/zenodo.19614571]
+**DOI**: [10.5281/zenodo.19614571](https://zenodo.org/records/19614571)
 
 ## Contacts
 
